@@ -1,0 +1,13 @@
+{
+  "name": "Neon Crunch",
+  "description": "A high-octane fast-food destination for the digital generation. Bold flavors, neon vibes, and lightning-fast ordering.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Online Ordering",
+    "Menu Explorer",
+    "App Rewards",
+    "Store Locator"
+  ]
+}
